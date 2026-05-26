@@ -1,0 +1,99 @@
+.index {
+  min-height: 100vh;
+  background: #f5f5f5;
+
+  &__banner {
+    height: 360px;
+    margin-bottom: 20px;
+  }
+
+  &__banner-item {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .banner-1 { background: linear-gradient(135deg, #FF6B35, #FF8F65); }
+  .banner-2 { background: linear-gradient(135deg, #4A90D9, #67B8F0); }
+
+  &__section {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 20px;
+  }
+
+  &__section-title {
+    font-size: 32px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  &__services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  &__service-item {
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+  }
+
+  &__service-icon { font-size: 56px; }
+  &__service-label { font-size: 26px; color: #666; margin-top: 8px; }
+
+  &__sitter-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  &__sitter-name { font-size: 30px; color: #333; }
+  &__sitter-rating { font-size: 26px; color: #FF9500; }
+
+  &__sitter-welcome {
+    background: linear-gradient(135deg, #FF6B35, #FF8F65);
+    padding: 60px 40px;
+    color: #fff;
+  }
+
+  &__sitter-greeting { font-size: 40px; font-weight: 700; }
+
+  &__sitter-entry {
+    background: #fff;
+    margin: 30px 20px;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  &__sitter-entry-text { font-size: 34px; font-weight: 600; color: #FF6B35; }
+
+  &__sitter-stats {
+    display: flex;
+    margin: 0 20px;
+    gap: 20px;
+  }
+
+  &__sitter-stat {
+    flex: 1;
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+  }
+
+  &__sitter-stat-value { display: block; font-size: 40px; font-weight: 700; color: #FF6B35; }
+  &__sitter-stat-label { display: block; font-size: 24px; color: #999; margin-top: 8px; }
+}

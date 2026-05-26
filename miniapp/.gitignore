@@ -1,0 +1,29 @@
+# ============================================
+# 前端小程序 - .gitignore
+# ============================================
+
+# 依赖
+node_modules/
+
+# 构建输出
+dist/
+temp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境配置
+.env.local

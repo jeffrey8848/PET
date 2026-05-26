@@ -1,0 +1,50 @@
+.order-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  &__pet {
+    font-size: 32px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  &__status {
+    font-size: 26px;
+    font-weight: 500;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  &__type,
+  &__time,
+  &__sitter {
+    font-size: 26px;
+    color: #666;
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  &__price {
+    font-size: 34px;
+    font-weight: 700;
+    color: #FF6B35;
+  }
+}

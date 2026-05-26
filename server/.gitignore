@@ -1,0 +1,27 @@
+# ============================================
+# 后端服务 - .gitignore
+# ============================================
+
+# Maven构建输出
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# 日志
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*~
+
+# 敏感配置（生产环境配置不要上传）
+application-prod.yml
